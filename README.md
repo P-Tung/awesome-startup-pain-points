@@ -78,6 +78,7 @@ Each row: the pain in one line, who has it, the PainBase score (demand x severit
 | Third-party APIs: bad docs, hidden requirements, auth that changes unannounced | Backend devs, integrators | 73 | [Reddit](https://www.reddit.com/r/softwaredevelopment/comments/uzodq6/question_what_is_the_most_difficult_time/) | [PainBase](https://www.painbase.space/feed/fc47244b-f070-406d-b0bf-af83a2379491?utm_source=github&utm_medium=awesome-list&utm_campaign=pain-points) |
 | GitHub issues, PRs and CI are unreliable and constantly interrupt work | Distributed dev teams | 70 | [X](https://x.com/mitchellh/status/2036546464802124182) | [PainBase](https://www.painbase.space/feed/5a214d1a-bab7-4a03-908e-833a82043c31?utm_source=github&utm_medium=awesome-list&utm_campaign=pain-points) |
 | Slack pings wreck flow state; ~23 min lost per interruption | Remote developers | 70 | [X](https://x.com/milan_milanovic/status/2029474496646717846) | [PainBase](https://www.painbase.space/feed/78db3f71-0e60-4dab-becf-fb1612b62e42?utm_source=github&utm_medium=awesome-list&utm_campaign=pain-points) |
+| [ReMynd](https://remyndai.com) | - | - | - | Local photographic memory for your Mac and your AI agents, useful for sales and go-to-market workflows. |
 
 <a id="ai-agents"></a>
 ### AI and coding agents
